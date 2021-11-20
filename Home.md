@@ -2,7 +2,7 @@
 this is an Documentation Wiki for The Ziro Set Go Engine or for short TSGE (The set go engine)
 
 ## Why?
-I found Prototyping games an far too long and complex thing to do, especially movment systems. So I made it even worse!
+I found Prototyping games an far too long and complex thing to do, especially movment systems. So I made it even worse! c:
 I personally dont like the Pygame library, So I am working on my first real Project, The Zero set Go Engine
 this should not be an Engine to realease games with (but It will be probably possible to do so in the future)
 This Engine works on the sloagen
