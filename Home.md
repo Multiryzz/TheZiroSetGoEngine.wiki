@@ -15,7 +15,7 @@ when can you use this engine
 * to use the F.A.R.T-G Technology (Fast Accelerated Render Test-Gpu) made by me ofc ;3333
 
 ### how to get started:
- * [Python Need to know](www.google.com)
+ * [Python Need to know](https://github.com/Multiryzz/TheZiroSetGoEngine/wiki/start)
  * [Installation]()
  * [API Basics](www.google.com)
  * [Documentation](www.google.com)
